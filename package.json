@@ -1,0 +1,30 @@
+{
+  "name": "coinstats-wallet-explainer",
+  "version": "1.0.0",
+  "description": "An AI agent that explains any crypto wallet and its activity in plain language, using the CoinStats API. Ships as an MCP server and a CLI.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "wallet-explain": "src/cli.js",
+    "wallet-explain-mcp": "src/mcp.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "scripts": {
+    "start": "node src/cli.js",
+    "mcp": "node src/mcp.js",
+    "test": "node --test test/*.test.js",
+    "demo": "node src/cli.js 0x72ee72e8445ab299e87727a12a5d3d2faad34da1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4.0.0"
+  }
+}
