@@ -17,7 +17,7 @@ Target length: **2:50**. The hackathon requires a demo video of 3 minutes or les
    node src/cli.js 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045 --chain ethereum --no-defi
    ```
 4. Have an MCP client open and connected (Claude Desktop, Claude Code, Cursor or Codex) with the `wallet-explainer` server configured, from `README.md` → "Use as an MCP server".
-5. Clean the terminal and make the font large. Use a 1080p or 720p screen recording (OBS, Loom, or your OS recorder).
+5. Clean the terminal (`. ~/.bashrc` or use a fresh window) and make the font large. Use a 1080p or 720p screen recording (OBS, Loom, or your OS recorder).
 6. The first time a wallet is explained, CoinStats may need a few seconds to sync its transactions. The demo wallets are already synced, so they answer in about 5 seconds.
 
 ## Script

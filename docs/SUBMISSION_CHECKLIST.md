@@ -37,7 +37,14 @@ Prize per track winner: $500 in USDC + 1 year of the CoinStats API Business plan
 3. Run the three demo commands from `docs/DEMO_SCRIPT.md` on your machine with your key. Make sure they work for you.
 4. Record the demo video (3 minutes or less) and upload it (YouTube unlisted or Vimeo).
 5. Tell the agent the video link so it can add it to the README.
-6. Fill in the submission form with: project name and one-line description, track (AI & MCP Agents), public repo URL, demo video URL, short write-up (problem, what it does, CoinStats endpoints, how it was built, what is next), technologies (CoinStats API, Model Context Protocol, Node.js), team (Sourabh Raj Giri).
+6. Fill in the submission form with:
+   - project name and a one-line description,
+   - track: AI & MCP Agents,
+   - public repo URL,
+   - demo video URL,
+   - short write-up: the problem, what it does, which CoinStats endpoints it uses, how it was built, what is next,
+   - built-with / technologies: CoinStats API, Model Context Protocol, Node.js,
+   - team: Sourabh Raj Giri.
 
 ## Rule to check
 
